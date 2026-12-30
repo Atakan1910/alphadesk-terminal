@@ -8,8 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "fetch:data": "tools\\python\\python.exe scripts/fetch_market_data.py",
-    "update-data": "tools\\python\\python.exe scripts/fetch_market_data.py"
+    "fetch:data": "python scripts/fetch_market_data.py",
+    "update-data": "python scripts/fetch_market_data.py"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
